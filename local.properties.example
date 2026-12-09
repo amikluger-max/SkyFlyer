@@ -1,0 +1,3 @@
+# Copy to local.properties (git-ignored) and fill in
+sdk.dir=/path/to/Android/sdk
+CESIUM_ION_TOKEN=your_cesium_ion_token_here
